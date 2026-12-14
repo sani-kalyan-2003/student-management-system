@@ -1,0 +1,142 @@
+
+.student-details-page {
+  width: 100%;
+}
+
+.details-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.details-heading h1 {
+  margin: 0 0 8px;
+  color: #172554;
+}
+
+.details-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.details-back-btn,
+.details-edit-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.details-back-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.student-profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.student-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.student-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.student-profile-header h2 {
+  margin: 0 0 6px;
+  color: #172554;
+}
+
+.student-profile-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.student-information {
+  padding-top: 20px;
+}
+
+.student-information h3 {
+  color: #172554;
+  margin: 15px 0;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.details-item {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 7px;
+  min-width: 0;
+}
+
+.details-item span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.details-item strong {
+  color: #172554;
+  overflow-wrap: anywhere;
+}
+
+.details-actions {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.details-edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.details-edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.details-error {
+  color: #dc2626;
+}
+
+@media (max-width: 600px) {
+  .details-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-profile-card {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,28 @@
+
+.App {
+  min-height: 100vh;
+  margin-left: 240px;
+  padding: 25px;
+  background: #f1f5f9;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .App {
+    margin-left: 0;
+    padding: 15px;
+    width: 100%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
